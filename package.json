@@ -111,14 +111,14 @@
     "site:preview": "vitepress preview docs --port 8000"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
-    "@typescript-eslint/eslint-plugin": "^8.73.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.46.2",
     "concurrently": "^10.0.7",
     "cross-env": "^10.0.0",
@@ -138,7 +138,7 @@
     "vue-tsc": "^3.3.14"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.68.7"
+    "@rollup/rollup-linux-x64-gnu": "^4.68.8"
   },
   "overrides": {
     "vue": "^3.5.43",
