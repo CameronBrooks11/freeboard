@@ -60,8 +60,8 @@ export const es = {
     labelMobile: "Móvil",
     labelAllowMobileEdit: "Permitir edición en el móvil (avanzado)",
     descriptionAllowMobileEdit:
-      "Habilitar solo cuando los usuarios móviles deban editar paneles en el dispositivo.",
-    labelThemeAuto: "Auto",
+      "Habilitar solo cuando los usuarios móviles deban editar tableros en el dispositivo.",
+    labelThemeAuto: "Automático",
     labelThemeDark: "Oscuro",
     labelThemeLight: "Claro",
     labelThemePaper: "Papel",
@@ -79,7 +79,7 @@ export const es = {
     localePreviewTitle: "Preferencia de idioma",
     localePreviewAutoResolves: "Automático usa ahora {locale}",
     localePreviewHint:
-      "Los cambios de idioma se aplican de inmediato y se guardan como preferencia de usuario. Selecciona Auto para seguir el idioma del navegador.",
+      "Los cambios de idioma se aplican de inmediato y se guardan como preferencia de usuario. Selecciona Automático para seguir el idioma del navegador.",
   },
   freeboardControl: {
     ...en.freeboardControl,
