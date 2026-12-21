@@ -135,9 +135,9 @@ test("supported locales translate representative login/dashboard/share strings",
       share: "Partager le tableau de bord",
     },
     es: {
-      login: "Iniciar sesion",
-      dashboard: "Configuracion",
-      share: "Compartir panel",
+      login: "Iniciar sesión",
+      dashboard: "Configuración",
+      share: "Compartir tablero",
     },
     de: {
       login: "Anmelden",
