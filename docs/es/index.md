@@ -12,15 +12,15 @@ alternateLocales:
 
 # Freeboard Documentation (ES)
 
-Bienvenido a la documentacion de Freeboard en espanol.
+Bienvenido a la documentación de Freeboard en español.
 
 ## Empezar
 
-1. [Manual en espanol](/es/manual/)
+1. [Manual en español](/es/manual/)
 2. [Demo](/demo/)
-3. [Referencias de desarrollo (canonicas)](/dev/components/)
+3. [Referencias de desarrollo (canónicas)](/dev/components/)
 
 ## Cobertura actual
 
-1. El contenido traducido cubre el inicio y las paginas de entrada a referencias tecnicas.
-2. Para paginas no traducidas, usa el manual canonico en ingles: [/manual/](/manual/).
+1. El contenido traducido cubre el inicio y las páginas de entrada a referencias técnicas.
+2. Para páginas no traducidas, usa el manual canónico en inglés: [/manual/](/manual/).

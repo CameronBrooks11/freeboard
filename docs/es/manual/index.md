@@ -14,11 +14,11 @@ alternateLocales:
 
 ## Ruta principal
 
-1. [Instalacion rapida](/es/manual/installation-quickstart)
-2. [Referencias tecnicas](/es/manual/references)
+1. [Instalación rápida](/es/manual/installation-quickstart)
+2. [Referencias técnicas](/es/manual/references)
 
-## Contenido canonico en ingles
+## Contenido canónico en inglés
 
-1. [Manual completo (ingles)](/manual/)
-2. [Installation (ingles)](/manual/installation)
-3. [Usage (ingles)](/manual/usage)
+1. [Manual completo (inglés)](/manual/)
+2. [Installation (inglés)](/manual/installation)
+3. [Usage (inglés)](/manual/usage)

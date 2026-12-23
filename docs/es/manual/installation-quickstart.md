@@ -10,7 +10,7 @@ alternateLocales:
   de: /de/manual/installation-quickstart
 ---
 
-# Instalacion Rapida (ES)
+# Instalación Rápida (ES)
 
 ## Requisitos
 
@@ -19,7 +19,7 @@ alternateLocales:
 3. Docker Engine `>=20.10`
 4. Docker Compose v2
 
-## Flujo rapido local
+## Flujo rápido local
 
 ```bash
 git clone https://github.com/CameronBrooks11/freeboard.git
@@ -30,12 +30,12 @@ cp .env.dev .env
 npm run dev
 ```
 
-## Endpoints utiles
+## Endpoints útiles
 
 1. UI: `http://127.0.0.1:5173`
 2. API: `http://127.0.0.1:4001/graphql`
 3. Gateway: `http://127.0.0.1:8001`
 
-## Referencia canonica
+## Referencia canónica
 
-1. [Installation (ingles)](/manual/installation)
+1. [Installation (inglés)](/manual/installation)
