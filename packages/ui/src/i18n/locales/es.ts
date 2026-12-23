@@ -58,7 +58,7 @@ export const es = {
     labelLanguageSpanish: "Español",
     labelLanguageGerman: "Alemán",
     labelMobile: "Móvil",
-    labelAllowMobileEdit: "Permitir edición en el móvil (avanzado)",
+    labelAllowMobileEdit: "Editar en el móvil (avanzado)",
     descriptionAllowMobileEdit:
       "Habilitar solo cuando los usuarios móviles deban editar tableros en el dispositivo.",
     labelThemeAuto: "Automático",
