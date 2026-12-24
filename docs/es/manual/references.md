@@ -10,20 +10,20 @@ alternateLocales:
   de: /de/manual/references
 ---
 
-# Referencias Tecnicas (ES)
+# Referencias Técnicas (ES)
 
-## Politica de referencias
+## Política de referencias
 
-Las referencias tecnicas generadas permanecen canonicas en ingles. Las paginas localizadas enlazan estas referencias sin duplicar artefactos generados.
+Las referencias técnicas generadas permanecen canónicas en inglés. Las páginas localizadas enlazan estas referencias sin duplicar artefactos generados.
 
-## Referencias canonicas
+## Referencias canónicas
 
 1. API TypeDoc: [/dev/api/](/dev/api/)
 2. Esquema GraphQL: [/dev/graphql/](/dev/graphql/)
 3. Componentes Vue: [/dev/components/](/dev/components/)
 
-## Guia de uso (ES)
+## Guía de uso (ES)
 
-1. Usa esta pagina como entrada localizada.
-2. Revisa las referencias canonicas para firmas exactas y detalles tecnicos.
-3. Si hay conflicto entre traduccion y referencia canonica, prevalece la referencia canonica.
+1. Usa esta página como entrada localizada.
+2. Revisa las referencias canónicas para firmas exactas y detalles técnicos.
+3. Si hay conflicto entre traducción y referencia canónica, prevalece la referencia canónica.
